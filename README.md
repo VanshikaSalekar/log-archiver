@@ -2,9 +2,9 @@
 
 A simple command-line tool to automatically archive log files by compressing them into `.tar.gz` format and storing them in a separate directory. This tool helps keep systems clean while preserving logs for future reference.
 
-🔗 **Project Page:** [https://roadmap.sh/projects/log-archive-tool](https://roadmap.sh/projects/log-archive-tool)
+🔗 **Project Page:** [https://roadmap.sh/projects/log-archive-tool]
 
-🔗 **GitHub Repository:** [https://github.com/VanshikaSalekar/log-archiver.git](https://github.com/YourUsername/log-archiver)
+🔗 **GitHub Repository:** [https://github.com/VanshikaSalekar/log-archiver]
 
 ## 🚀 Features
 
@@ -35,7 +35,7 @@ log-archiver/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/VanshikaSalekar/log-archiver.git
+git clone https://github.com/VanshikaSalekar/log-archiver
 cd log-archiver
 ```
 

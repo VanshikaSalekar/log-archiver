@@ -4,7 +4,7 @@ A simple command-line tool to automatically archive log files by compressing the
 
 🔗 **Project Page:** [https://roadmap.sh/projects/log-archive-tool](https://roadmap.sh/projects/log-archive-tool)
 
-🔗 **GitHub Repository:** [https://github.com/YourUsername/log-archiver](https://github.com/YourUsername/log-archiver)
+🔗 **GitHub Repository:** [https://github.com/VanshikaSalekar/log-archiver.git](https://github.com/YourUsername/log-archiver)
 
 ## 🚀 Features
 
@@ -35,7 +35,7 @@ log-archiver/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/YourUsername/log-archiver.git
+git clone https://github.com/VanshikaSalekar/log-archiver.git
 cd log-archiver
 ```
 
